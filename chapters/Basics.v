@@ -180,12 +180,8 @@ Proof. simpl. reflexivity.  Qed.
     calculates points for the finished homework problems in the
     chapter.  These scripts are mostly for the auto-grading
     tools, but you may also want to use them to double-check
-    that your file is well formatted before handing it in.  In a
-    terminal window, either type "[make BasicsTest.vo]" or do the
-    following:
-
-       coqc -Q . LF Basics.v
-       coqc -Q . LF BasicsTest.v
+    that your file is well formatted before handing it in.  From this
+    repository's root, run [make checks/BasicsTest.vo].
 
     There is no need to hand in [BasicsTest.v] itself (or [Preface.v]).
 
@@ -202,7 +198,7 @@ Proof. simpl. reflexivity.  Qed.
     the [String] module from the standard library.  We'll use strings
     ourselves in later chapters, but we need to [Require] it here so
     that the grading scripts can use it for internal purposes. *)
-From Coq Require Export String.
+From Stdlib Require Export String.
 
 (* ================================================================= *)
 (** ** Booleans *)

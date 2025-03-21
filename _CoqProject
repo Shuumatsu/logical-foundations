@@ -1,1 +1,21 @@
--Q . LF
+-Q chapters LF
+-Q checks LF.Checks
+
+chapters/Basics.v
+chapters/Induction.v
+chapters/Lists.v
+chapters/Poly.v
+chapters/Tactics.v
+chapters/Logic.v
+chapters/IndProp.v
+chapters/ProofObjects.v
+chapters/IndPrinciples.v
+
+checks/BasicsTest.v
+checks/InductionTest.v
+checks/ListsTest.v
+checks/PolyTest.v
+checks/TacticsTest.v
+checks/LogicTest.v
+checks/IndPropTest.v
+checks/ProofObjectsTest.v

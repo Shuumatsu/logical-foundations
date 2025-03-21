@@ -624,7 +624,7 @@ Qed.
     statements, not just equalities.  To enable this behavior, we have
     to import the Coq library that supports it: *)
 
-From Coq Require Import Setoids.Setoid.
+From Stdlib Require Import Setoids.Setoid.
 
 (** A "setoid" is a set equipped with an equivalence relation,
     that is, a relation that is reflexive, symmetric, and transitive.

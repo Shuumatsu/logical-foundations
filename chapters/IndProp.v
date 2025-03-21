@@ -2,7 +2,7 @@
 
 Set Warnings "-notation-overridden,-parsing".
 From LF Require Export Logic.
-From Coq Require Export Lia.
+From Stdlib Require Export Lia.
 
 (* ################################################################# *)
 (** * Inductively Defined Propositions *)
@@ -1970,7 +1970,7 @@ Proof.
 
 (** We will implement a regex matcher that matches strings represented
     as lists of ASCII characters: *)
-Require Import Coq.Strings.Ascii.
+From Stdlib.Strings Require Import Ascii.
 
 Definition string := list ascii.
 
